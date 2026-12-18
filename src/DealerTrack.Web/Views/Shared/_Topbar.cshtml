@@ -1,0 +1,20 @@
+﻿<header class="top">
+    <div class="top-left">
+        <button type="button" class="menu-toggle" data-sidebar-toggle aria-controls="app-sidebar" aria-expanded="false" aria-label="Buka menu navigasi">☰</button>
+        <div class="brand">
+            <span class="logo" aria-hidden="true">DT</span>
+            <span>DealerTrack</span>
+            <span class="sim-badge">DEMO LOKAL</span>
+        </div>
+    </div>
+    <div class="top-right">
+        <div class="user-meta">
+            <span class="role">@User.GetRoleLabel()</span>
+            <span class="user-name">@User.GetDisplayName()</span>
+        </div>
+        <form method="post" action="/auth/logout" class="inline-form">
+            @Html.AntiForgeryToken()
+            <button type="submit" class="btn btn-ghost top-logout">Keluar</button>
+        </form>
+    </div>
+</header>

@@ -48,4 +48,3 @@ Source aplikasi MVP (Domain, Application, Infrastructure, Web MVC), script datab
 - `database/`: script SQL idempoten `001`–`004`, `900_rollback.sql`, dan panduan least privilege.
 - `evidence/`: bukti tersanitasi (build, unit, integration, runtime smoke, security, UAT, release).
 - `mockup.html` dan `reference/`: referensi visual/brief awal.
-# secure-sdlc-kelompok-3
